@@ -1,0 +1,8 @@
+{
+  "name": "DocuMind AI",
+  "description": "An advanced AI workspace for OCR, document translation with structure preservation, and intelligent chat using Gemini 3 Pro and 2.5 Flash.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
